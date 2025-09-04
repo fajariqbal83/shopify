@@ -3,22 +3,32 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Expert Solar Quotes</title>
+    <title>Shopify Reporting</title>
+
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" 
+        rel="stylesheet">
 
     <link rel="stylesheet" href="dashboard.css" />
      </head>
   <body>
     <!--Header Section-->
     <div class="header-bg">
-      <div class="shopify-title">Shopify Reporting Dashboard</div>
-       <input class="search-bar-header" type="text" placeholder="Search...">
-       <img src="symbols/sign-circle.png">
+   <div class="header-shopify">
+       <div class="shopify-title">Shopify Reporting Dashboard</div>
+       <div class="right-section">
+        <input class="search-bar-header" type="text" placeholder="Search...">
+       <img class="sign-circle" src="symbols/sign-circle.png">
        <div class="sa-container">
         <img class="sa-sign" src="symbols/sa-sign.png">
        <div class="sa-text">Super Admin</div>
        <img src="symbols/down.png">
        </div>
-      
+       <img class="more-button" src="symbols/more.png">  
+       </div>
+   </div>
+    
     </div>
 
    
@@ -28,7 +38,7 @@
 <div class="side-bar-bg">
   <div class="text-logo">
      <img class="shopify-logo" src="symbols/logo-1.png">
-    <div>
+    <div class="shopify-repo-text">
       <div class="shopify-text">Shopify</div>
     <div class="reporting-text">Reporting</div>
     </div>
@@ -95,6 +105,181 @@
   </div>
 
    </div>
-   
-  </body>
+
+   <div class="side-bar-bg-end">
+  <div class="sa-text-logo">
+     <img class="sa-logo-end" src="symbols/sa-sign.png">
+    <div class="sa-mail-text">
+      <div class="sa-text-end">Super Admin</div>
+    <div class="sa-com-text">admin@shopify-reporting.com</div>
+    </div>
+   </div>
+   </div>
+
+    <div class="collapse-bg-end">
+  <div class="collapse-text-logo">
+     <img class="collapse-logo-end" src="symbols/back.png">
+      <div class="collapse-text-end">Collapse</div>
+    </div>
+   </div>
+  
+
+
+
+    <!--Dashboard Section-->
+<div class="dashboard-text-container">
+      <div>
+      <div class="main-text">Dashboard</div>
+    <div class="main-description">Welcome back! Here&#39;s what&#39;s happening with your store.</div>
+    </div>
+   <div class="days-sign">
+     <button class="days-button">Last 30 days</button>
+    <img class="circle-sign" src="symbols/circle.png">
+   </div>
+</div>
+
+<!--Reporting Section-->
+
+
+  <div class="sales-container">
+
+
+ <div class="first-two">
+
+    <div class="bg-sales">
+  <div class="sales-info">
+  <div class="sales-left">
+  <button class="dollars-bg"><img class="dollars-sign" src="symbols/dollars-sign.png"></button>
+<div class="sales-amount">$0.00</div>
+<div class="sales-text">Total Sales</div>
+</div>
+
+<div class="arrow-percent">
+  <img class="arrow-icon" src="symbols/right-up.png">
+<div class="percentage">+0.0%</div>
+</div>
+</div>
+</div>
+
+<div class="bg-sales">
+  <div class="sales-info">
+  <div class="sales-left">
+  <button class="dollars-bg"><img class="dollars-sign" src="symbols/bag (1).png"></button>
+<div class="sales-amount">0</div>
+<div class="sales-text">Total Orders</div>
+</div>
+
+<div class="arrow-percent">
+  <img class="arrow-icon" src="symbols/right-up.png">
+<div class="percentage">+0.0%</div>
+</div>
+</div>
+</div>
+
+ </div>
+
+
+  <div class="last-two">
+
+    <div class="bg-sales">
+  <div class="sales-info">
+  <div class="sales-left">
+  <button class="dollars-bg"><img class="dollars-sign" src="symbols/group.png"></button>
+<div class="sales-amount">0</div>
+<div class="sales-text">Customers</div>
+</div>
+
+<div class="arrow-percent">
+  <img class="arrow-icon" src="symbols/right-up.png">
+<div class="percentage">+0.0%</div>
+</div>
+</div>
+</div>
+
+<div class="bg-sales">
+    <div class="sales-info">
+  <div class="sales-left">
+  <button class="dollars-bg"><img class="dollars-sign" src="symbols/graph-analysis.png"></button>
+<div class="sales-amount">$0.00</div>
+<div class="sales-text">Avg Order Value</div>
+</div>
+
+<div class="arrow-percent">
+  <img class="arrow-icon" src="symbols/right-up.png">
+<div class="percentage">+0.0%</div>
+</div>
+</div>
+  </div>
+
+  </div>
+
+
+</div>
+
+
+<!--Sales Trend Section-->
+<div class="sales-trend-container">
+  
+<div class="sales-trend-bg">
+ 
+  <div class="top-text-container">
+    <div class="trend-title">Sales Trend</div>
+<div class="trend-description">Sales performance over time</div>
+  </div>
+  
+
+<div class="nodata-bg">
+    <div  class="nodata-container">
+    <button class="graph-bg"><img class="graph-img" src="symbols/graph-analysis.png"></button>
+<div class="nodata-text">No data available</div>
+<div class="data-description">Sales trend data will appear here once you have orders.</div>
+</div>
+</div>
+
+</div>
+
+<div class="sales-trend-bg">
+ 
+  <div  class="top-text-container">
+    <div class="trend-title">Top Product</div>
+<div class="trend-description">Best performing products</div>
+  </div>
+  
+
+<div class="nodata-bg">
+    <div  class="nodata-container">
+    <button class="graph-bg"><img class="graph-img" src="symbols/package.png"></button>
+<div class="nodata-text">No product data</div>
+<div class="data-description">Product sales data will appear here once you have orders.</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!--Recent orders Section-->
+<div class="orders-all-container">
+  <div class="recent-order-bg">
+ 
+  <div class="orders-info-top">
+    <div>
+    <div class="order-title">Recent Order</div>
+<div class="order-description">Latest orders from your store</div>
+  </div>
+  <div class="view-order">View all orders</div>
+  </div>
+  
+
+<div class="orders-bg">
+    <div  class="orders-container">
+    <button class="graph-bg"><img class="graph-img" src="symbols/bag (1).png"></button>
+<div class="nodata-text">No recent orders</div>
+<div class="data-description">Orders will appear here once you start receiving them.</div>
+</div>
+</div>
+
+</div>
+</div>
+
+</body>
 </html>
