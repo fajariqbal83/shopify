@@ -10,11 +10,12 @@
       href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="dashboard.css" />
+    <link rel="stylesheet" href="allstyles.css" />
   </head>
   <body>
     <!--Header Section-->
-    <div class="header-bg">
+    <header>
+      <div class="header-bg">
       <div class="header-shopify">
         <div class="shopify-title">Shopify Reporting Dashboard</div>
         <div class="right-section">
@@ -33,8 +34,10 @@
         </div>
       </div>
     </div>
+    </header>
     <!--Side Bar Section-->
-    <div class="side-bar-bg">
+    <nav>
+      <div class="side-bar-bg">
       <div class="text-logo">
         <img class="shopify-logo" src="symbols/logo-1.png" />
         <div class="shopify-repo-text">
@@ -46,7 +49,7 @@
     <div class="side-bar-bg-one">
       <div class="dashboard-container">
         <img class="dashboard-sign" src="symbols/dashboard (1).png" />
-        <div class="dashboard-text">Dashboard</div>
+        <div class="dashboard-text"><a class="dashboard-button" href="dashboard.html">Dashboard</a></div>
       </div>
       <div class="dashboard-container">
         <img class="dashboard-sign" src="symbols/bag (1).png" />
@@ -58,7 +61,7 @@
       </div>
       <div class="dashboard-container">
         <img class="dashboard-sign" src="symbols/wallet.png" />
-        <div class="dashboard-text">Shopify Orders</div>
+        <div class="dashboard-text"><a class="order-botton" href="orders.html">Shopify Orders</a></div>
       </div>
       <div class="dashboard-container">
         <img class="dashboard-sign" src="symbols/circle.png" />
@@ -106,6 +109,7 @@
         <div class="collapse-text-end">Collapse</div>
       </div>
     </div>
+    </nav>
     <!--Dashboard Section-->
     <div class="dashboard-text-container">
       <div>
