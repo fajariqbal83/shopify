@@ -1241,6 +1241,15 @@ body {
   color: #717a88;
 }
 
+.settings-button {
+  text-decoration: none;
+  color: #717a88;
+}
+
+.sign-text-settings:hover .settings-button {
+  color: #5673dd;
+}
+
 .sign-text-settings:hover {
   background-color: #eff6ff;
   box-shadow: 3px 0 0 blue;
